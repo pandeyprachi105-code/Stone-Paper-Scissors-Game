@@ -1,9 +1,9 @@
 
-  const emojis = { rock: '🪨', paper: '📄', scissors: '✂️' };
-  const choices = ['rock', 'paper', 'scissors'];
+  const emojis = { stone: '🪨', paper: '📄', scissors: '✂️' };
+  const choices = ['stone', 'paper', 'scissors'];
   let playerScore = 0, cpuScore = 0, round = 0;
 
-  const beats = { rock: 'scissors', paper: 'rock', scissors: 'paper' };
+  const beats = { stone: 'scissors', paper: 'stone', scissors: 'paper' };
 
   function play(playerChoice) {
     const cpuChoice = choices[Math.floor(Math.random() * 3)];
