@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+
+<div class="game">
+  <center><h1 class="sr-only">--Rock🪨  Paper📄  Scissors✂️--</h1></center>
+<br><br>
+  <div class="scoreboard">
+    <div class="score-card">
+      <div class="score-label">You</div>
+      <div class="score-value" id="player-score">0</div>
+    </div>
+    <div class="vs">vs</div>
+    <div class="score-card">
+      <div class="score-label">Computer</div>
+      <div class="score-value" id="cpu-score">0</div>
+    </div>
+  </div>
+
+  <div class="arena">
+    <div class="player-side">
+      <span class="choice-emoji" id="player-display">🤔</span>
+      <span class="player-label">YOU</span>
+    </div>
+    <div class="divider-line"></div>
+    <div class="player-side">
+      <span class="choice-emoji" id="cpu-display">🤖</span>
+      <span class="player-label">COMPUTER</span>
+    </div>
+  </div>
+
+  <div class="result-text" id="result-text">Pick your move to begin</div>
+  <div class="round-label" id="round-label"></div>
+
+  <div class="choices">
+    <button class="choice-btn" onclick="play('rock')" aria-label="Choose rock">
+      <span class="icon">🪨</span>
+      <span class="name">Rock</span>
+    </button>
+    <button class="choice-btn" onclick="play('paper')" aria-label="Choose paper">
+      <span class="icon">📄</span>
+      <span class="name">Paper</span>
+    </button>
+    <button class="choice-btn" onclick="play('scissors')" aria-label="Choose scissors">
+      <span class="icon">✂️</span>
+      <span class="name">Scissors</span>
+    </button>
+  </div>
+
+  <button class="reset-btn" onclick="resetGame()">
+    <i class="ti ti-refresh" aria-hidden="true"></i> Reset scores
+  </button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
